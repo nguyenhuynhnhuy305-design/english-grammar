@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>English Grammar – Grade 6-9</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Patrick+Hand&display=swap">
+<style>
+:root{--bg:#f6f9e4;--bg2:#e6f0cf;--card:#fffef5;--ink:#3b4a2f;--dk:#4a6b3a;--g:#7aa84a;--gl:#c9e0a5;--y:#f5cd5a;--line:#d8e4bd;--shadow:rgba(74,107,58,.15);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b2316;--bg2:#243020;--card:#26321f;--ink:#e8efd9;--dk:#b9d98f;--g:#9cc86a;--gl:#3a4d2c;--y:#f1c552;--line:#3a4a2e;--shadow:rgba(0,0,0,.3);color-scheme:dark}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Patrick Hand","Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:Fredoka,"Segoe UI",system-ui,sans-serif;margin:0}
+/* HERO */
+.hero{position:relative;overflow:hidden;min-height:600px;background:radial-gradient(circle at 50% 40%,var(--bg) 0,var(--bg2) 100%)}
+.blob{position:absolute;border-radius:50%;background:var(--gl);opacity:.5}
+.b1{width:420px;height:300px;left:-140px;top:-90px}.b2{width:520px;height:380px;right:-160px;bottom:-190px}
+.bubble{position:absolute;background:var(--card);border:4px solid var(--gl);border-radius:46% 54% 50% 50%/55% 50% 50% 45%;color:var(--dk);font-weight:700;text-align:center;box-shadow:0 4px 0 var(--shadow)}
+.tl{left:4%;top:7%;width:270px;padding:22px 20px;font-size:30px;line-height:1.15;transform:rotate(-6deg)}
+.tl u{text-decoration:none;display:block;border-bottom:4px solid var(--y);width:fit-content;margin:auto;border-radius:4px}
+.br{right:5%;bottom:9%;width:210px;padding:26px 16px;font-size:30px;line-height:1.1;transform:rotate(-8deg)}
+.crown{position:absolute;left:50%;top:5%;width:130px;transform:translateX(-50%)}
+.title{position:absolute;left:50%;top:50%;transform:translate(-50%,-48%);text-align:center;width:100%;line-height:.9}
+.title span{display:block;font-family:Fredoka,sans-serif;font-weight:700;-webkit-text-stroke:12px var(--card);paint-order:stroke fill;text-shadow:0 5px 0 var(--shadow)}
+.title .e{color:var(--dk);font-size:clamp(70px,11vw,160px)}.title .g{color:var(--g);font-size:clamp(70px,11.5vw,170px)}
+.uline{position:absolute;left:50%;bottom:13%;width:min(620px,60%);transform:translateX(-50%)}
+.star{position:absolute;color:var(--g);font-size:34px}.star.y{color:var(--y)}
+.note{position:absolute;right:3%;top:6%;width:260px;background:var(--card);border:3px solid var(--gl);border-radius:8px;padding:16px 18px 12px;transform:rotate(2.5deg);box-shadow:0 6px 0 var(--shadow)}
+.note h3{font-family:"Patrick Hand",cursive;color:var(--dk);font-size:24px;border-bottom:3px solid var(--y);display:inline-block;margin-bottom:6px}
+.note a{display:block;color:var(--dk);text-decoration:none;font-size:21px}.note a:hover{color:var(--g)}
+.note a::before{content:"✔";color:var(--dk);font-weight:900;margin-right:10px;font-size:22px}
+.pin{position:absolute;top:-22px;right:34px;font-size:34px}
+.books{position:absolute;left:-10px;bottom:0;width:300px}
+.bk{height:62px;border-radius:8px 14px 14px 8px;color:#fff;font:600 28px Fredoka,sans-serif;display:flex;align-items:center;padding-left:46px;box-shadow:inset -10px 0 0 rgba(0,0,0,.08),0 3px 0 var(--shadow);border-right:8px solid rgba(255,255,255,.35)}
+.bk1{background:#6f9f50;width:270px;margin-left:0}.bk2{background:#5f9449;width:285px;margin-left:10px;margin-top:-4px}.bk3{background:#f0cf6b;color:#6b5a1f;width:300px;margin-top:-4px}
+.cup{position:absolute;left:62px;bottom:178px;width:92px;height:84px;background:var(--card);border:4px solid var(--dk);border-radius:6px 6px 26px 26px;display:grid;place-items:center;color:var(--y);font-size:34px}
+.pen{position:absolute;bottom:230px;width:20px;border-radius:10px 10px 3px 3px;border:3px solid var(--dk)}
+.p1{left:58px;height:96px;background:#6f9f50;transform:rotate(-24deg)}.p2{left:100px;height:130px;background:var(--y);transform:rotate(-2deg);bottom:236px}.p3{left:132px;height:100px;background:#f3d9a8;transform:rotate(22deg)}
+.open{position:absolute;right:3%;bottom:-6px;width:280px;height:150px;display:flex;transform:rotate(-5deg)}
+.open i{flex:1;background:var(--card);border:4px solid var(--dk);border-bottom-width:8px;background-image:repeating-linear-gradient(var(--card) 0 20px,var(--line) 20px 23px)}
+.open i:first-child{border-radius:60% 0 0 10%/20% 0 0 10%}.open i:last-child{border-radius:0 60% 10% 0/0 20% 10% 0}
+.cta{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);background:var(--g);color:#fff;text-decoration:none;font:600 22px Fredoka,sans-serif;padding:10px 28px;border-radius:40px;box-shadow:0 5px 0 var(--dk)}
+/* NAV */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:3px solid var(--gl);display:flex;gap:8px;overflow-x:auto;padding:10px 16px;justify-content:center}
+nav a{white-space:nowrap;text-decoration:none;color:var(--dk);font:600 16px Fredoka,sans-serif;padding:6px 16px;border-radius:30px;background:var(--bg2)}
+nav a:hover{background:var(--g);color:#fff}
+/* CONTENT */
+main{max-width:1050px;margin:auto;padding:30px 18px 60px}
+section{margin-top:46px}
+.sh{display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.sh b{background:var(--g);color:#fff;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 24px Fredoka,sans-serif;box-shadow:0 4px 0 var(--dk)}
+h2{font-size:clamp(28px,4vw,38px);color:var(--dk)}h3{color:var(--dk);font-size:21px;margin:18px 0 6px}
+.lead{margin:0 0 14px;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:3px solid var(--gl);border-radius:18px;padding:14px 18px;box-shadow:0 4px 0 var(--shadow)}
+.card h3{margin-top:2px}.card p{margin:4px 0}
+.ex{color:var(--dk);font-style:italic}
+.tip{background:#fff8d6;color:#5c4d12;border-left:6px solid var(--y);border-radius:10px;padding:10px 14px;margin:14px 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tip{background:#3a3418;color:#f5e8a8}}
+.wrap{overflow-x:auto;border:3px solid var(--gl);border-radius:16px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{padding:8px 12px;text-align:left;border-bottom:2px solid var(--line);vertical-align:top}
+th{background:var(--g);color:#fff;font:600 17px Fredoka,sans-serif}
+tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:var(--dk)}
+code{background:var(--bg2);padding:1px 7px;border-radius:6px;font:15px ui-monospace,Consolas,monospace}
+/* QUIZ */
+.q{background:var(--card);border:3px solid var(--gl);border-radius:18px;padding:14px 18px;margin-bottom:12px}
+.q p{margin:0 0 8px;font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{font:inherit;color:var(--ink);background:var(--bg2);border:2px solid var(--gl);border-radius:30px;padding:4px 16px;cursor:pointer}
+.opts button:hover{border-color:var(--g)}.opts .ok{background:#a8d672;color:#1f3a0c;border-color:#6f9f50}.opts .no{background:#f4b9a8;color:#5a1d0c;border-color:#d9806a}
+#score{font:600 22px Fredoka,sans-serif;color:var(--dk);text-align:center;margin-top:10px}
+footer{text-align:center;padding:30px 16px 40px;background:var(--bg2);color:var(--dk);font:600 20px Fredoka,sans-serif}
+@media (max-width:820px){
+.hero{min-height:0;display:flex;flex-direction:column;align-items:center;gap:18px;padding:28px 16px 90px}
+.hero>*{position:relative!important;inset:auto!important;transform:none!important}
+.tl{width:240px;font-size:26px}.crown{width:90px;order:-1}.title{order:1}.note{order:2;width:min(320px,100%)}.br{order:3;width:190px}.uline,.books,.cup,.pen,.open,.star{display:none}
+.cta{order:4}
+.title span{-webkit-text-stroke-width:8px}}
+
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.tab,.btn{font:600 16px Fredoka,"Segoe UI",sans-serif;color:var(--dk);background:var(--bg2);border:3px solid var(--gl);border-radius:30px;padding:5px 18px;cursor:pointer}
+.tab:hover,.btn:hover{border-color:var(--g)}
+.tab.on,.btn.pri{background:var(--g);color:#fff;border-color:var(--dk)}
+.gx{background:var(--card);border:3px solid var(--gl);border-radius:16px;padding:6px 18px}
+.gx p{margin:10px 0}.gx small{display:block;opacity:.85}
+.lv{font:600 20px Fredoka,sans-serif;margin:24px 0 10px;padding:4px 16px;border-radius:30px;display:inline-block;color:#fff}
+.lv.e{background:#7aa84a}.lv.m{background:#d99a2b}.lv.h{background:#d0603f}
+.q.good{border-color:#6f9f50}.q.bad{border-color:#d9806a}
+.opts .sel{background:var(--g);color:#fff;border-color:var(--dk)}
+.exp{margin-top:10px;padding:8px 12px;border-radius:10px;font-size:16px;background:var(--bg2)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.res{background:var(--card);border:3px dashed var(--g);border-radius:16px;padding:10px 18px;margin-top:14px;font:600 19px Fredoka,sans-serif;color:var(--dk)}
+#mbox{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:8px;align-items:center;background:var(--card);border:3px solid var(--gl);border-radius:30px;padding:4px 8px;box-shadow:0 4px 0 var(--shadow)}
+#mbox .tab{padding:3px 12px}#vol{width:70px;accent-color:var(--g)}
+
+.about{display:grid;grid-template-columns:240px 1fr;gap:26px;align-items:center;background:var(--card);border:3px solid var(--gl);border-radius:26px;padding:24px;box-shadow:0 6px 0 var(--shadow)}
+.about img{width:220px;height:220px;border-radius:50%;object-fit:cover;border:6px solid var(--g);box-shadow:0 0 0 6px var(--gl);margin:auto;display:block}
+.about h3{font-size:28px;margin:0 0 4px}.about .role{display:inline-block;background:var(--y);color:#5c4d12;font:600 16px Fredoka,sans-serif;padding:2px 14px;border-radius:30px;margin-bottom:10px}
+.about p{margin:8px 0}.mission{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.mission div{background:var(--bg2);border-radius:16px;padding:10px 14px}.mission b{display:block;color:var(--dk);font:600 18px Fredoka,sans-serif}
+@media (max-width:700px){.about{grid-template-columns:1fr;text-align:center}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}.stats div{background:var(--g);color:#fff;border-radius:18px;padding:12px;text-align:center;box-shadow:0 4px 0 var(--dk)}.stats b{display:block;font:700 34px Fredoka,sans-serif}.stats span{font-size:16px}
+.faq details{background:var(--card);border:3px solid var(--gl);border-radius:14px;padding:8px 16px;margin-bottom:10px}.faq summary{cursor:pointer;font:600 18px Fredoka,sans-serif;color:var(--dk)}.faq p{margin:8px 0 4px}
+.msg{margin-top:20px;background:#fff8d6;color:#5c4d12;border:3px dashed var(--y);border-radius:22px;padding:16px 22px}.msg b{font:600 20px Fredoka,sans-serif}.msg p{margin:6px 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .msg{background:#3a3418;color:#f5e8a8}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <div class="bubble tl">Grammar<br>for<br><u>Grade 6–9</u></div>
+  <svg class="crown" viewBox="0 0 130 90" fill="none" stroke="#f5cd5a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 80 L8 28 L38 52 L65 14 L92 52 L122 28 L118 80 Z"/><circle cx="8" cy="22" r="6" fill="#f5cd5a"/><circle cx="65" cy="8" r="6" fill="#f5cd5a"/><circle cx="122" cy="22" r="6" fill="#f5cd5a"/></svg>
+  <h1 class="title"><span class="e">English</span><span class="g">Grammar</span></h1>
+  <svg class="uline" viewBox="0 0 600 30" fill="none"><path d="M10 22 Q300 -4 590 18" stroke="#4a6b3a" stroke-width="8" stroke-linecap="round"/></svg>
+  <span class="star" style="left:30%;top:14%">★</span><span class="star" style="left:21%;top:52%">★</span><span class="star y" style="left:50%;bottom:20%">★</span><span class="star" style="right:24%;top:13%">★</span><span class="star" style="right:12%;bottom:26%">★</span><span class="star" style="left:41%;bottom:6%">★</span>
+  <aside class="note"><span class="pin">📌</span><h3>Grammar Topics:</h3>
+    <a href="#tenses">Tenses</a><a href="#articles">Articles</a><a href="#prepositions">Prepositions</a><a href="#conjunctions">Conjunctions</a><a href="#structure">Sentence Structure</a><a href="#more">…</a></aside>
+  <div class="bubble br">Learn<br>Practice<br>Improve ♥</div>
+  <div class="pen p1"></div><div class="pen p2"></div><div class="pen p3"></div><div class="cup">★</div>
+  <div class="books"><div class="bk bk1">Grammar</div><div class="bk bk2">English</div><div class="bk bk3">Grade 6-9</div></div>
+  <div class="open"><i></i><i></i></div>
+  <a class="cta" href="#tenses">Bắt đầu học →</a>
+</header>
+
+<nav>
+  <a href="#tenses">Tenses</a><a href="#articles">Articles</a><a href="#prepositions">Prepositions</a><a href="#conjunctions">Conjunctions</a><a href="#structure">Sentence Structure</a><a href="#more">More</a><a href="#practice">Practice</a><a href="#advanced">⭐ Nâng cao</a><a href="#about">About</a>
+</nav>
+
+<main>
+<section id="tenses">
+  <div class="sh"><b>1</b><h2>Tenses – Các thì</h2></div>
+  <p class="lead">Thì cho biết hành động xảy ra <em>khi nào</em> và <em>diễn ra như thế nào</em>. S = chủ ngữ, V = động từ nguyên mẫu, V2 = quá khứ, V3 = quá khứ phân từ.</p>
+  <div class="wrap"><table>
+    <tr><th>Thì</th><th>Công thức</th><th>Ví dụ</th><th>Dấu hiệu</th></tr>
+    <tr><td>Present Simple</td><td><code>S + V(s/es)</code></td><td class="ex">She plays tennis every day.</td><td>always, usually, often, every day</td></tr>
+    <tr><td>Present Continuous</td><td><code>S + am/is/are + V-ing</code></td><td class="ex">He is reading a book now.</td><td>now, at the moment, look!</td></tr>
+    <tr><td>Present Perfect</td><td><code>S + have/has + V3</code></td><td class="ex">I have finished my homework.</td><td>already, yet, just, since, for, ever</td></tr>
+    <tr><td>Present Perfect Continuous</td><td><code>S + have/has been + V-ing</code></td><td class="ex">They have been waiting for two hours.</td><td>for, since, all day, recently</td></tr>
+    <tr><td>Past Simple</td><td><code>S + V2/V-ed</code></td><td class="ex">We visited Hue last year.</td><td>yesterday, ago, last week, in 2020</td></tr>
+    <tr><td>Past Continuous</td><td><code>S + was/were + V-ing</code></td><td class="ex">I was cooking when he called.</td><td>while, when, at 8 p.m. yesterday</td></tr>
+    <tr><td>Past Perfect</td><td><code>S + had + V3</code></td><td class="ex">She had left before I arrived.</td><td>before, after, by the time, already</td></tr>
+    <tr><td>Past Perfect Continuous</td><td><code>S + had been + V-ing</code></td><td class="ex">He had been sleeping for an hour when I came.</td><td>for, since, before + mốc quá khứ</td></tr>
+    <tr><td>Future Simple</td><td><code>S + will + V</code></td><td class="ex">I will call you tomorrow.</td><td>tomorrow, next week, soon, probably</td></tr>
+    <tr><td>Future Continuous</td><td><code>S + will be + V-ing</code></td><td class="ex">At 8 p.m. I will be studying.</td><td>at this time tomorrow, at + giờ</td></tr>
+    <tr><td>Future Perfect</td><td><code>S + will have + V3</code></td><td class="ex">By 2030 she will have graduated.</td><td>by + mốc tương lai, by the time</td></tr>
+    <tr><td>Future Perfect Continuous</td><td><code>S + will have been + V-ing</code></td><td class="ex">By May I will have been working here for 5 years.</td><td>by…, for + khoảng thời gian</td></tr>
+  </table></div>
+  <div class="tip">💡 <b>Mẹo:</b> Phủ định thêm <code>do/does/did not</code> (thì đơn) hoặc <code>not</code> sau trợ động từ. Nghi vấn: đảo trợ động từ lên trước chủ ngữ – <i>Does she play tennis?</i></div>
+  <h3>Quy tắc thêm -s/-es, -ing, -ed</h3>
+  <div class="grid">
+    <div class="card"><h3>V + s / es</h3><p>Thêm <b>-es</b> sau s, x, z, ch, sh, o: <span class="ex">watch → watches</span>. Phụ âm + y → <b>-ies</b>: <span class="ex">study → studies</span>.</p></div>
+    <div class="card"><h3>V-ing</h3><p>Bỏ e cuối: <span class="ex">make → making</span>. Gấp đôi phụ âm: <span class="ex">run → running</span>. -ie → -ying: <span class="ex">lie → lying</span>.</p></div>
+    <div class="card"><h3>V-ed / bất quy tắc</h3><p>Thường thêm -ed: <span class="ex">played</span>. Bất quy tắc: <span class="ex">go – went – gone; see – saw – seen; buy – bought – bought</span>.</p></div>
+  </div>
+</section>
+
+<section id="articles">
+  <div class="sh"><b>2</b><h2>Articles – Mạo từ</h2></div>
+  <p class="lead">Mạo từ đứng trước danh từ: <b>a, an, the</b> hoặc không dùng mạo từ (zero article).</p>
+  <div class="grid">
+    <div class="card"><h3>a</h3><p>Trước danh từ đếm được số ít, <b>âm đầu là phụ âm</b>, nhắc đến lần đầu.</p><p class="ex">a book, a university /ju:/, a house</p></div>
+    <div class="card"><h3>an</h3><p>Trước danh từ đếm được số ít, <b>âm đầu là nguyên âm</b> (a, e, i, o, u).</p><p class="ex">an apple, an hour (h câm), an umbrella</p></div>
+    <div class="card"><h3>the</h3><p>Khi người nói và người nghe đều biết rõ đối tượng; vật duy nhất; nhắc lại lần hai; so sánh nhất.</p><p class="ex">the sun, the moon, the best student, the Pacific Ocean</p></div>
+    <div class="card"><h3>Không dùng (Ø)</h3><p>Danh từ số nhiều/không đếm được nói chung; bữa ăn, môn học, ngôn ngữ, tên riêng, môn thể thao.</p><p class="ex">I like Ø music. They play Ø football. She speaks Ø English.</p></div>
+  </div>
+  <div class="tip">💡 <b>Ví dụ ghép:</b> <i>I saw <u>a</u> dog. <u>The</u> dog was very big.</i> – Lần đầu dùng <b>a</b>, nhắc lại dùng <b>the</b>.</div>
+</section>
+
+<section id="prepositions">
+  <div class="sh"><b>3</b><h2>Prepositions – Giới từ</h2></div>
+  <p class="lead">Giới từ chỉ thời gian, nơi chốn, phương hướng và mối quan hệ giữa các thành phần trong câu.</p>
+  <div class="wrap"><table>
+    <tr><th></th><th>IN</th><th>ON</th><th>AT</th></tr>
+    <tr><td>Thời gian</td><td>tháng, năm, mùa, buổi: <i>in May, in 2024, in summer, in the morning</i></td><td>thứ, ngày: <i>on Monday, on May 5th, on my birthday</i></td><td>giờ, thời điểm: <i>at 7 o’clock, at night, at noon, at the weekend</i></td></tr>
+    <tr><td>Nơi chốn</td><td>không gian bao quanh, thành phố, nước: <i>in the room, in Hanoi, in Vietnam</i></td><td>trên bề mặt: <i>on the table, on the wall, on the second floor</i></td><td>điểm cụ thể: <i>at school, at the bus stop, at 25 Le Loi Street</i></td></tr>
+  </table></div>
+  <h3>Giới từ chỉ phương hướng &amp; khác</h3>
+  <div class="grid">
+    <div class="card"><p><b>to</b> (đến), <b>from</b> (từ), <b>into</b> (vào trong), <b>out of</b> (ra khỏi), <b>across</b> (băng qua), <b>through</b> (xuyên qua)</p><p class="ex">She walked into the room.</p></div>
+    <div class="card"><p><b>under</b> (dưới), <b>above</b> (phía trên), <b>between</b> (giữa hai), <b>among</b> (giữa nhiều), <b>behind</b> (sau), <b>next to</b> (cạnh)</p><p class="ex">The cat is under the chair.</p></div>
+    <div class="card"><p><b>for</b> (cho/trong khoảng), <b>since</b> (từ khi), <b>during</b> (trong suốt), <b>by</b> (bởi/trước), <b>with</b> (cùng), <b>without</b> (không có)</p><p class="ex">I have lived here for 5 years.</p></div>
+    <div class="card"><h3>Cụm cố định</h3><p><span class="ex">good at, interested in, afraid of, depend on, listen to, look for, think about, be late for, be proud of</span></p></div>
+  </div>
+</section>
+
+<section id="conjunctions">
+  <div class="sh"><b>4</b><h2>Conjunctions – Liên từ</h2></div>
+  <p class="lead">Liên từ nối từ, cụm từ hoặc mệnh đề với nhau.</p>
+  <div class="grid">
+    <div class="card"><h3>Coordinating (FANBOYS)</h3><p><b>F</b>or – vì · <b>A</b>nd – và · <b>N</b>or – cũng không · <b>B</b>ut – nhưng · <b>O</b>r – hoặc · <b>Y</b>et – tuy nhiên · <b>S</b>o – vì vậy</p><p class="ex">I was tired, so I went to bed.</p><p>Nối hai mệnh đề độc lập: dùng dấu phẩy trước liên từ.</p></div>
+    <div class="card"><h3>Subordinating</h3><p><b>because/since</b> (vì), <b>although/though</b> (mặc dù), <b>if/unless</b> (nếu/trừ khi), <b>when/while/after/before</b> (thời gian), <b>so that</b> (để mà)</p><p class="ex">Although it was raining, we went out.</p></div>
+    <div class="card"><h3>Correlative (cặp)</h3><p><b>both…and</b>, <b>either…or</b>, <b>neither…nor</b>, <b>not only…but also</b>, <b>whether…or</b></p><p class="ex">She is both smart and kind.</p></div>
+    <div class="card"><h3>Transition words</h3><p><b>however</b> (tuy nhiên), <b>therefore</b> (do đó), <b>moreover</b> (hơn nữa), <b>then</b> (sau đó)</p><p class="ex">It was late; however, he kept working.</p></div>
+  </div>
+  <div class="tip">⚠️ <b>Lưu ý:</b> Không dùng <i>although</i> và <i>but</i> trong cùng một câu. ✗ Although it rained, but we went out. ✓ Although it rained, we went out.</div>
+</section>
+
+<section id="structure">
+  <div class="sh"><b>5</b><h2>Sentence Structure – Cấu trúc câu</h2></div>
+  <p class="lead">Thứ tự cơ bản trong tiếng Anh: <b>S (chủ ngữ) + V (động từ) + O (tân ngữ) + trạng ngữ (nơi chốn – thời gian)</b>.</p>
+  <div class="grid">
+    <div class="card"><h3>Simple – câu đơn</h3><p>1 mệnh đề độc lập.</p><p class="ex">The students study hard.</p></div>
+    <div class="card"><h3>Compound – câu ghép</h3><p>2 mệnh đề độc lập + liên từ FANBOYS / dấu chấm phẩy.</p><p class="ex">I like tea, but she likes coffee.</p></div>
+    <div class="card"><h3>Complex – câu phức</h3><p>1 mệnh đề độc lập + 1 mệnh đề phụ thuộc.</p><p class="ex">When the bell rang, we left.</p></div>
+    <div class="card"><h3>Compound-complex</h3><p>≥ 2 mệnh đề độc lập + ≥ 1 mệnh đề phụ thuộc.</p><p class="ex">Although it was late, I finished, and she went home.</p></div>
+  </div>
+  <h3>Các loại câu theo mục đích</h3>
+  <div class="wrap"><table>
+    <tr><th>Loại</th><th>Công dụng</th><th>Ví dụ</th></tr>
+    <tr><td>Declarative</td><td>Câu khẳng định / phủ định</td><td class="ex">He doesn’t like fish.</td></tr>
+    <tr><td>Interrogative</td><td>Câu hỏi (Yes/No, Wh-)</td><td class="ex">Where do you live?</td></tr>
+    <tr><td>Imperative</td><td>Câu mệnh lệnh, yêu cầu</td><td class="ex">Open your book, please.</td></tr>
+    <tr><td>Exclamatory</td><td>Câu cảm thán</td><td class="ex">What a beautiful day!</td></tr>
+  </table></div>
+  <h3>Thứ tự tính từ (OSASCOMP)</h3>
+  <p>Opinion – Size – Age – Shape – Colour – Origin – Material – Purpose: <span class="ex">a lovely small old round red Vietnamese wooden table</span></p>
+</section>
+
+<section id="more">
+  <div class="sh"><b>…</b><h2>More Topics – Chủ đề mở rộng</h2></div>
+  <div class="grid">
+    <div class="card"><h3>Conditionals (If)</h3><p><b>Type 0:</b> If + S + V(s), S + V(s) – <span class="ex">If you heat ice, it melts.</span></p><p><b>Type 1:</b> If + V(s), S + will + V – <span class="ex">If it rains, I will stay home.</span></p><p><b>Type 2:</b> If + V2, S + would + V – <span class="ex">If I were rich, I would travel.</span></p><p><b>Type 3:</b> If + had + V3, S + would have + V3 – <span class="ex">If I had known, I would have come.</span></p></div>
+    <div class="card"><h3>Passive voice – Câu bị động</h3><p><code>S + be + V3 (+ by agent)</code></p><p class="ex">Active: Tom wrote the letter.<br>Passive: The letter was written by Tom.</p><p>Chia “be” theo thì của câu gốc.</p></div>
+    <div class="card"><h3>Reported speech – Câu tường thuật</h3><p>Lùi thì và đổi đại từ, trạng từ.</p><p class="ex">“I am tired,” she said. → She said (that) she was tired.</p><p>now → then · today → that day · tomorrow → the next day</p></div>
+    <div class="card"><h3>Comparisons – So sánh</h3><p><b>Ngắn:</b> tall → taller → the tallest</p><p><b>Dài:</b> beautiful → more beautiful → the most beautiful</p><p><b>Bất quy tắc:</b> good → better → the best; bad → worse → the worst</p></div>
+    <div class="card"><h3>Relative clauses</h3><p><b>who</b> (người), <b>which</b> (vật), <b>that</b> (người/vật), <b>whose</b> (sở hữu), <b>where</b> (nơi chốn)</p><p class="ex">The girl who sits next to me is my cousin.</p></div>
+    <div class="card"><h3>Modal verbs</h3><p><b>can</b> (khả năng), <b>should</b> (lời khuyên), <b>must</b> (bắt buộc), <b>may/might</b> (có thể), <b>would</b> (lịch sự)</p><p class="ex">You should drink more water.</p></div>
+  </div>
+</section>
+
+<section id="practice">
+  <div class="sh"><b>★</b><h2>Practice – Ví dụ &amp; Bài tập</h2></div>
+  <p class="lead">Chọn dạng bài, xem ví dụ theo từng lớp, rồi làm 15 câu từ dễ đến khó. Bấm “Kiểm tra đáp án” để biết câu nào đúng, câu nào sai và đọc giải thích.</p>
+  <div id="app"></div>
+</section>
+<section id="advanced">
+  <div class="sh"><b>⭐</b><h2>Advanced – Dành cho học sinh giỏi</h2></div>
+  <p class="lead">Kiến thức mở rộng thường gặp ở đề học sinh giỏi, thi chuyên và các kỳ thi cấp tỉnh. Mỗi chủ đề có phần kiến thức kèm ví dụ và hơn 10 câu từ nâng cao đến thử thách (tổng cộng gần 100 câu).</p>
+  <div id="adv"></div>
+</section>
+<section id="about">
+  <div class="sh"><b>♥</b><h2>About – Về chúng mình</h2></div>
+  <div class="about">
+    <img src="data:image/jpeg;base64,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" alt="Miss Như – nhà sáng lập website">
+    <div>
+      <h3>Xin chào, mình là Miss Như!</h3>
+      <span class="role">👑 Nhà sáng lập</span>
+      <p>Mình thành lập website <b>English Grammar for Grade 6–9</b> vì muốn giúp các bạn <b>rèn luyện thêm ngữ pháp tiếng Anh ngoài giờ học</b>, đồng thời giúp các bạn <b>hiểu rõ hơn những kiến thức chưa hiểu trên lớp</b>.</p>
+      <p>Hy vọng mỗi ngày bạn chỉ cần dành một chút thời gian ở đây là sẽ thấy tiếng Anh dễ hơn và tự tin hơn. Cố lên nhé! ♥</p>
+      <div class="mission">
+        <div><b>📖 Học thêm ngoài giờ</b>Ví dụ theo từng lớp 6–9, dễ xem, dễ nhớ.</div>
+        <div><b>💡 Hiểu sâu kiến thức</b>Mỗi câu bài tập đều có giải thích đúng/sai.</div>
+        <div><b>🌟 Luyện tập mỗi ngày</b>Từ cơ bản đến nâng cao: Learn · Practice · Improve.</div>
+      </div>
+    </div>
+  </div>
+  <p class="lead" style="margin-top:20px">Nhiều bạn nghe cô giảng trên lớp nhưng vẫn còn chỗ chưa kịp hiểu, hoặc chưa có thời gian luyện tập đủ nhiều. Website này ra đời để lấp khoảng trống đó: bạn có thể học lại bất cứ lúc nào, ở bất cứ đâu, theo tốc độ của riêng mình.</p>
+  <div class="stats"><div><b>5</b><span>chủ đề ngữ pháp</span></div><div><b>140</b><span>ví dụ theo lớp 6–9</span></div><div><b>75</b><span>bài tập cơ bản</span></div><div><b>94</b><span>câu nâng cao</span></div></div>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>🎯 Website dành cho ai?</h3><p>• Học sinh lớp 6, 7, 8, 9 muốn học thêm ngoài giờ.<br>• Bạn chưa hiểu bài trên lớp và muốn xem lại từ từ.<br>• Bạn cần ôn trước kiểm tra, thi học kỳ.<br>• Bạn học tốt và muốn thử sức với kiến thức nâng cao.</p></div>
+    <div class="card"><h3>🧭 Cách sử dụng</h3><p>1. Chọn chủ đề ở menu phía trên.<br>2. Đọc lý thuyết và xem ví dụ đúng lớp của bạn.<br>3. Làm bài tập từ Dễ → Trung bình → Khó.<br>4. Bấm “Kiểm tra đáp án” rồi đọc giải thích câu sai.<br>5. Bấm “Làm lại” để luyện cho chắc.</p></div>
+    <div class="card"><h3>📝 Mẹo học hiệu quả</h3><p>• Mỗi ngày học một chút, đều đặn hơn học dồn.<br>• Tự đặt thêm 1–2 câu ví dụ của riêng mình.<br>• Sai ở đâu thì ghi lại chỗ đó.<br>• Đọc to câu ví dụ để nhớ lâu hơn.<br>• Làm xong bài dễ rồi mới thử bài khó.</p></div>
+  </div>
+  <h3 style="margin-top:26px">❓ Câu hỏi thường gặp</h3>
+  <div class="faq">
+    <details><summary>Mình học lớp 6 thì nên bắt đầu từ đâu?</summary><p>Bạn bắt đầu từ <b>Tenses</b> (thì hiện tại đơn, hiện tại tiếp diễn) và <b>Articles</b>, rồi chọn tab <b>Lớp 6</b> trong phần ví dụ để xem các câu phù hợp trình độ.</p></details>
+    <details><summary>Mình làm sai nhiều câu thì sao?</summary><p>Không sao cả! Sai là cách học nhanh nhất. Hãy đọc kỹ phần giải thích dưới mỗi câu, xem lại lý thuyết rồi bấm “Làm lại”.</p></details>
+    <details><summary>Phần ⭐ Nâng cao có khó không?</summary><p>Phần này có kiến thức ngoài chương trình, phù hợp với bạn học giỏi hoặc muốn thử thách. Nếu chưa vững phần cơ bản, bạn nên làm phần cơ bản trước nhé.</p></details>
+    <details><summary>Điểm của mình có được lưu lại không?</summary><p>Hiện tại trang chưa lưu điểm. Khi tải lại trang, bài làm sẽ được làm mới để bạn luyện lại từ đầu.</p></details>
+    <details><summary>Sao mình không nghe thấy nhạc?</summary><p>Trình duyệt chỉ cho phát âm thanh sau khi bạn nhấp vào trang. Hãy bấm nút <b>🎵 Nhạc</b> ở góc dưới bên phải, kiểm tra âm lượng thiết bị và thanh chỉnh âm lượng nhé.</p></details>
+  </div>
+  <div class="msg"><b>💌 Lời nhắn từ Miss Như</b><p>Ngữ pháp không đáng sợ như bạn nghĩ đâu. Chỉ cần hiểu quy tắc, xem nhiều ví dụ và luyện tập đều đặn, bạn sẽ tiến bộ từng ngày. Chúc các bạn học vui và thật tự tin với tiếng Anh nhé! ♥</p></div>
+</section>
+</main>
+
+<footer>Learn · Practice · Improve ♥ <br><small style="font-weight:500">Founder: Miss Như</small><br><small style="font-weight:500">English Grammar for Grade 6–9</small></footer>
+
+<div id="mbox"><button class="tab" id="mus">🔇 Nhạc: Tắt</button><input id="vol" type="range" min="0" max="1" step="0.01" value="0.6" aria-label="Âm lượng"></div>
+<script>
+const T=[
+{n:"Tenses",
+ex:{6:[["My mother cooks dinner every evening.","Hiện tại đơn: thói quen; chủ ngữ số ít thêm -s/es."],["We are learning English now.","Hiện tại tiếp diễn: đang diễn ra (now)."]],
+7:[["I visited my grandma last summer.","Quá khứ đơn: hành động đã xong, có mốc thời gian (last summer)."],["I think it will rain tomorrow.","Tương lai đơn: dự đoán, will + V."]],
+8:[["She has lived here for three years.","Hiện tại hoàn thành: bắt đầu trong quá khứ, còn đến nay (for)."],["I was doing my homework when the phone rang.","Quá khứ tiếp diễn + quá khứ đơn: hành động đang xảy ra thì bị cắt ngang."]],
+9:[["When we arrived, the film had already started.","Quá khứ hoàn thành: xảy ra trước một hành động khác trong quá khứ."],["By next June, he will have finished the project.","Tương lai hoàn thành: xong trước một mốc tương lai (by)."]]},
+q:{e:[["He ___ football every Sunday.",["play","plays","is playing"],1,"“every Sunday” → hiện tại đơn; chủ ngữ he nên thêm -s."],["Look! It ___ now.",["rains","rained","is raining"],2,"“Look!”, “now” → hiện tại tiếp diễn: is + V-ing."],["They ___ to the zoo yesterday.",["go","went","goes"],1,"“yesterday” → quá khứ đơn; go → went."],["I ___ you tomorrow.",["will call","called","call"],0,"“tomorrow” → tương lai đơn: will + V."]],
+m:[["She ___ in Hue since 2018.",["lives","has lived","is living"],1,"since + mốc thời gian → hiện tại hoàn thành: has + V3."],["I ___ TV when you called.",["watched","was watching","have watched"],1,"Hành động đang diễn ra thì bị cắt ngang → quá khứ tiếp diễn."],["We ___ dinner yet.",["haven’t had","didn’t have","don’t have"],0,"“yet” trong câu phủ định → hiện tại hoàn thành: haven’t + V3."]],
+h:[["By the time we arrived, the film ___.",["started","had started","has started"],1,"Xảy ra trước “we arrived” (quá khứ) → quá khứ hoàn thành: had + V3."],["By 2030, she ___ her studies.",["will finish","will have finished","has finished"],1,"“By + mốc tương lai” → tương lai hoàn thành: will have + V3."],["He ___ for two hours when I came.",["was waiting","had been waiting","has been waiting"],1,"Hành động kéo dài liên tục trước mốc quá khứ → quá khứ hoàn thành tiếp diễn."]]}},
+{n:"Articles",
+ex:{6:[["I have a pen and an eraser.","a trước âm phụ âm (pen); an trước âm nguyên âm (eraser)."],["The sun is hot.","the dùng cho vật duy nhất."]],
+7:[["She is an honest girl.","“h” câm trong honest → đọc /ˈɒnɪst/ nên dùng an."],["My father is a university teacher.","university bắt đầu bằng âm /j/ (phụ âm) nên dùng a."]],
+8:[["He plays the guitar, but his sister plays football.","Nhạc cụ dùng the; môn thể thao không dùng mạo từ."],["Hanoi is the capital of Vietnam.","the + danh từ xác định, duy nhất."]],
+9:[["It was the first time I had seen the Mekong.","the + số thứ tự (first) và tên sông."],["The rich are not always happy.","the + tính từ chỉ một nhóm người."]]},
+q:{e:[["I have ___ apple.",["a","an","the"],1,"apple bắt đầu bằng nguyên âm → an."],["She is ___ teacher.",["a","an","the"],0,"teacher bắt đầu bằng phụ âm → a."],["___ sun rises in the east.",["A","The","An"],1,"Mặt trời là duy nhất → the."],["My brother is ___ engineer.",["a","an","the"],1,"engineer bắt đầu bằng âm nguyên âm /e/ → an."]],
+m:[["He plays ___ piano.",["a","the","(no article)"],1,"Nhạc cụ dùng the: play the piano."],["I usually have ___ breakfast at 6.",["a","the","(no article)"],2,"Bữa ăn thường không dùng mạo từ."],["She waited for ___ hour.",["a","an","the"],1,"“h” câm trong hour → an."]],
+h:[["I saw a man. ___ man was carrying a bag.",["A","The","An"],1,"Nhắc lại lần hai → the."],["He is ___ tallest boy in our class.",["a","the","an"],1,"So sánh nhất luôn có the."],["___ Nile is the longest river in Africa.",["A","The","(no article)"],1,"Tên sông dùng the: the Nile."]]}},
+{n:"Prepositions",
+ex:{6:[["I get up at 6 a.m. on Sundays.","at + giờ; on + thứ."],["The book is on the table.","on: ở trên bề mặt."]],
+7:[["We went to Da Lat in July.","in + tháng."],["She is good at maths.","be good at + danh từ."]],
+8:[["He has waited for you since 7 o’clock.","since + mốc thời gian; for + khoảng thời gian."],["The cat jumped out of the box.","out of: ra khỏi."]],
+9:[["Despite the rain, we went out.","despite + danh từ/V-ing (= in spite of)."],["He insisted on paying the bill.","insist on + V-ing."]]},
+q:{e:[["My class starts ___ 7 a.m.",["in","on","at"],2,"at + giờ cụ thể."],["The pen is ___ the desk.",["in","on","at"],1,"on: trên bề mặt."],["I was born ___ 2012.",["in","on","at"],0,"in + năm."],["See you ___ Friday.",["in","on","at"],1,"on + thứ trong tuần."]],
+m:[["She is interested ___ music.",["in","on","at"],0,"be interested in."],["We have lived here ___ ten years.",["for","since","during"],0,"for + khoảng thời gian."],["He is afraid ___ spiders.",["of","from","with"],0,"be afraid of."]],
+h:[["___ the heavy rain, the match went on.",["Despite","Although","Because"],0,"Despite + cụm danh từ; although/because đi với mệnh đề."],["He is allergic ___ peanuts.",["to","with","of"],0,"be allergic to."],["She apologised ___ being late.",["for","of","about"],0,"apologise for + V-ing."]]}},
+{n:"Conjunctions",
+ex:{6:[["I like tea and she likes coffee.","and: nối hai ý cùng loại."],["He is tired, so he goes to bed.","so: chỉ kết quả."]],
+7:[["I stayed at home because it was raining.","because + mệnh đề: chỉ nguyên nhân."],["Do you want tea or coffee?","or: lựa chọn."]],
+8:[["Although he was ill, he went to school.","although: nhượng bộ (mặc dù); không dùng thêm but."],["You will fail unless you study.","unless = if … not."]],
+9:[["Not only is she smart, but she is also kind.","Not only đứng đầu câu → đảo trợ động từ lên trước chủ ngữ."],["Neither Tom nor his sisters like spinach.","neither…nor: động từ chia theo chủ ngữ gần nhất (sisters → like)."]]},
+q:{e:[["I like apples ___ oranges.",["and","but","so"],0,"and nối hai ý cùng loại."],["She is tired, ___ she goes to bed.",["but","so","or"],1,"Kết quả → so."],["Do you want tea ___ coffee?",["or","and","so"],0,"Lựa chọn → or."],["He is poor, ___ he is happy.",["but","so","because"],0,"Hai ý tương phản → but."]],
+m:[["She stayed home ___ she was ill.",["because","although","but"],0,"Nguyên nhân → because."],["___ it was cold, he wore a T-shirt.",["Because","Although","So"],1,"Hai ý trái ngược → although."],["You can’t go out ___ you finish your homework.",["if","unless","because"],1,"unless = if … not: nếu không làm xong bài thì không được đi."]],
+h:[["Not only ___ clever but also hard-working.",["she is","is she","does she"],1,"Not only ở đầu câu → đảo ngữ: is she."],["Neither my brother nor my parents ___ coffee.",["likes","like","is liking"],1,"Chia theo chủ ngữ gần nhất: my parents → like."],["I will call you as soon as I ___ home.",["get","will get","got"],0,"Mệnh đề thời gian ở tương lai dùng hiện tại đơn."]]}},
+{n:"Sentence Structure",
+ex:{6:[["She reads books.","Câu đơn: S + V + O."],["Is he a student?","Câu hỏi với be: đảo be lên trước chủ ngữ."]],
+7:[["I do my homework, and she watches TV.","Câu ghép: hai mệnh đề độc lập nối bằng and."],["What time do you get up?","Wh-question: Wh + trợ động từ + S + V."]],
+8:[["If it rains, we will stay at home.","Câu phức: mệnh đề If + mệnh đề chính (điều kiện loại 1)."],["The book that I borrowed is interesting.","Mệnh đề quan hệ bổ nghĩa cho danh từ."]],
+9:[["Hardly had I sat down when the phone rang.","Đảo ngữ với Hardly: Hardly + had + S + V3 + when …"],["The man whose car was stolen called the police.","whose chỉ sở hữu trong mệnh đề quan hệ."]]},
+q:{e:[["Which is a correct sentence?",["Likes she music.","She likes music.","Music likes she."],1,"Trật tự cơ bản: S + V + O."],["___ do you live?",["Where","What","Who"],0,"Hỏi nơi chốn → Where."],["Which one is a question?",["He is a doctor.","Is he a doctor?","He a doctor is."],1,"Câu hỏi với be: Is + S + …?"],["Which is an imperative sentence?",["Close the door.","She closes the door.","Does she close it?"],0,"Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu."]],
+m:[["“I like tea, but she likes coffee.” is a ___ sentence.",["simple","compound","complex"],1,"Hai mệnh đề độc lập nối bằng but → câu ghép."],["“When it rains, we stay home.” is a ___ sentence.",["simple","compound","complex"],2,"Có mệnh đề phụ thuộc (When…) → câu phức."],["Choose the correct word order.",["She often goes to school by bike.","She goes often to school by bike.","She goes to school often by bike."],0,"Trạng từ tần suất đứng trước động từ thường."]],
+h:[["The woman ___ lives next door is a nurse.",["who","whose","which"],0,"Thay cho người, làm chủ ngữ → who."],["If I ___ rich, I would buy a big house.",["am","was","were"],2,"Điều kiện loại 2: If + S + were/V2, S + would + V."],["The cake ___ by my mother yesterday.",["made","was made","is made"],1,"Bị động quá khứ đơn: was/were + V3."]]}}
+];
+let cur=0,gr=6,chk=false,ans={};
+const $=s=>document.querySelector(s);
+const LV=[["e","🌱 Dễ – Easy"],["m","🌿 Trung bình – Medium"],["h","🔥 Khó – Hard"]];
+function render(){
+  const t=T[cur];let n=0;
+  let h='<div class="tabs">'+T.map((x,i)=>`<button class="tab ${i==cur?"on":""}" data-i="${i}">${x.n}</button>`).join("")+"</div>";
+  h+='<h3>📘 Ví dụ theo lớp</h3><div class="tabs">'+[6,7,8,9].map(g=>`<button class="tab ${g==gr?"on":""}" data-g="${g}">Lớp ${g}</button>`).join("")+"</div>";
+  h+='<div class="gx">'+t.ex[gr].map(e=>`<p><b class="ex">${e[0]}</b><small>👉 ${e[1]}</small></p>`).join("")+"</div>";
+  h+=`<div class="tip">💡 <b>Mẹo nhớ:</b> ${t.tip}</div><h3>✏️ Bài tập từ dễ đến khó</h3>`;
+  const sc={e:0,m:0,h:0};
+  LV.forEach(([k,l])=>{
+    h+=`<div class="lv ${k}">${l}</div>`;
+    t.q[k].forEach(q=>{
+      const i=n++,a=ans[cur+"_"+i],ok=a===q[2];if(chk&&ok)sc[k]++;
+      h+=`<div class="q ${chk?(ok?"good":"bad"):""}"><p>${i+1}. ${q[0]}</p><div class="opts">`+q[1].map((o,j)=>{let c="";if(chk){if(j===q[2])c="ok";else if(j===a)c="no"}else if(j===a)c="sel";return `<button class="${c}" data-q="${i}" data-o="${j}">${o}</button>`}).join("")+"</div>";
+      if(chk)h+=`<div class="exp">${ok?"✅ Chính xác! ":(a===undefined?"⚠️ Bạn chưa chọn. ":"❌ Chưa đúng. ")}Đáp án: <b>${q[1][q[2]]}</b>. ${q[3]}</div>`;
+      h+="</div>";
+    });
+  });
+  h+='<div class="bar"><button class="btn pri" data-act="check">✔ Kiểm tra đáp án</button><button class="btn" data-act="reset">↺ Làm lại</button></div>';
+  if(chk){const s=sc.e+sc.m+sc.h;h+=`<div class="res">🎯 Kết quả: ${s}/${n} · Dễ ${sc.e}/${t.q.e.length} · Trung bình ${sc.m}/${t.q.m.length} · Khó ${sc.h}/${t.q.h.length}<br>${s>=n*.9?"Xuất sắc! 🌟":s>=n*.7?"Khá tốt, đọc lại giải thích câu sai nhé 👍":s>=n*.5?"Tạm ổn, hãy ôn lại phần lý thuyết ở trên 📖":"Cố lên! Xem lại lý thuyết rồi làm lại nhé 💪"}</div>`;window._s=s/n}
+  $("#app").innerHTML=h;
+}
+/* ===== Âm thanh (tạo bằng WebAudio, không cần file ngoài) ===== */
+let ac,mg,sg,bus,mt,on=false,nt=0,bar=0,auto=false;
+const N=m=>440*Math.pow(2,(m-69)/12),CH=[[60,64,67,72],[55,59,62,67],[57,60,64,69],[53,57,60,65]],PEN=[72,74,76,79,81,84],BASE=[60,62,64,65,67,69,71,72];
+function ctx(){if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();mg=ac.createGain();mg.gain.value=0;mg.connect(ac.destination);sg=ac.createGain();sg.gain.value=.35;sg.connect(ac.destination);bus=ac.createGain();bus.connect(mg);const dl=ac.createDelay(2),fb=ac.createGain(),wet=ac.createGain();dl.delayTime.value=.3;fb.gain.value=.3;wet.gain.value=.3;bus.connect(dl);dl.connect(fb);fb.connect(dl);dl.connect(wet);wet.connect(mg)}if(ac.state==="suspended")ac.resume();return ac}
+function tone(m,t,d,ty,v,out){const o=ac.createOscillator(),g=ac.createGain();o.type=ty;o.frequency.value=N(m);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(out);o.start(t);o.stop(t+d+.05)}
+function swell(m,t,d,v,at){const o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=N(m);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+at);g.gain.linearRampToValueAtTime(0,t+d);o.connect(g);g.connect(bus);o.start(t);o.stop(t+d+.1)}
+function sched(){if(!on)return;const d=.3,A=[0,1,2,1,0,1,2,3];while(nt<ac.currentTime+3){const c=CH[bar%4];for(let i=0;i<8;i++){const t=nt+i*d;tone(c[A[i]],t,.5,"triangle",.07,bus);if(i%2==0&&Math.random()>.3)tone(PEN[Math.random()*PEN.length|0],t,.45,"sine",.1,bus);if(i%4==0)tone(c[0]-12,t,.7,"sine",.13,bus)}nt+=8*d;bar++}}
+function setVol(){if(mg)mg.gain.setTargetAtTime(on?+$("#vol").value:0,ac.currentTime,.4)}
+function music(){ctx();on=!on;clearInterval(mt);if(on){nt=Math.max(nt,ac.currentTime+.1);sched();mt=setInterval(sched,1000)}setVol();$("#mus").textContent=on?"🎵 Nhạc: Bật":"🔇 Nhạc: Tắt"}
+function sfx(i){try{ctx();const t=ac.currentTime,b=BASE[i%8]+12;[0,4,7,12].forEach((s,k)=>tone(b+s,t+k*.08,.28,"triangle",.4,sg))}catch(e){}}
+function pop(ok){try{ctx();const t=ac.currentTime;(ok?[72,76,79,84]:[57,53]).forEach((m,k)=>tone(m,t+k*.12,.3,ok?"triangle":"sine",.4,sg))}catch(e){}}
+$("#mus").onclick=()=>music();
+$("#vol").oninput=setVol;
+document.addEventListener("pointerdown",e=>{if(auto)return;auto=true;if(e.target.closest("#mbox"))return;try{if(!on)music()}catch(x){}});
+const IDS=["tenses","articles","prepositions","conjunctions","structure","more","practice","advanced","about"];
+document.querySelectorAll("nav a,.note a,.cta").forEach(a=>a.addEventListener("click",()=>{const i=IDS.indexOf((a.getAttribute("href")||"").slice(1));sfx(i<0?0:i)}));
+$("#app").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.i!==undefined){cur=+b.dataset.i;chk=false;sfx(cur);render()}
+  else if(b.dataset.g!==undefined){gr=+b.dataset.g;sfx(+b.dataset.g-6);render()}
+  else if(b.dataset.q!==undefined){if(chk)return;ans[cur+"_"+b.dataset.q]=+b.dataset.o;sfx(6);render()}
+  else if(b.dataset.act==="check"){chk=true;render();pop(window._s>=.6);$(".res").scrollIntoView({behavior:"smooth",block:"center"})}
+  else if(b.dataset.act==="reset"){for(const k in ans)if(k.startsWith(cur+"_"))delete ans[k];chk=false;sfx(5);render()}
+});
+
+/* ===== Thêm ví dụ & mẹo nhớ ===== */
+const TIP=["Nhìn dấu hiệu thời gian trước (every, now, yesterday, since, tomorrow, by…) rồi mới chọn thì.","a/an phụ thuộc vào ÂM đầu chứ không phải chữ cái đầu: an hour, a university.","in = bên trong/tháng/năm · on = bề mặt/thứ/ngày · at = điểm cụ thể/giờ.","FANBOYS: For, And, Nor, But, Or, Yet, So. Although và but không đi chung một câu.","Trật tự: S + V + O + nơi chốn + thời gian. Trạng từ tần suất đứng trước động từ thường."];
+const X=[
+{6:[["She doesn’t eat meat.","Phủ định hiện tại đơn: does not + V."],["Are they playing chess now?","Nghi vấn hiện tại tiếp diễn: Are + S + V-ing?"],["The sun rises in the east.","Sự thật hiển nhiên → hiện tại đơn."]],
+7:[["Did you watch TV last night?","Nghi vấn quá khứ đơn: Did + S + V?"],["We are going to visit Hue next week.","Dự định: be going to + V."],["It was raining at 7 p.m. yesterday.","Quá khứ tiếp diễn: was/were + V-ing."]],
+8:[["I have never eaten sushi.","Trải nghiệm: have never + V3."],["He has just left.","just (vừa mới) → hiện tại hoàn thành."],["They have been playing for an hour.","Hiện tại hoàn thành tiếp diễn: nhấn mạnh quá trình kéo dài."]],
+9:[["She had been working for hours when he called.","Quá khứ hoàn thành tiếp diễn."],["This time next week, I will be lying on the beach.","Tương lai tiếp diễn: đang xảy ra tại một thời điểm tương lai."],["By the end of this year, I will have been teaching for ten years.","Tương lai hoàn thành tiếp diễn."]]},
+{6:[["I need an orange.","orange bắt đầu bằng nguyên âm → an."],["She is a nurse.","Nghề nghiệp dùng a/an."],["Close the window, please.","the: người nghe biết rõ cửa sổ nào."]],
+7:[["He goes to school by bus.","Cụm cố định: go to school (đi học), by bus – không mạo từ."],["I have a dog. The dog is black.","Lần đầu a, nhắc lại the."],["An hour has sixty minutes.","“h” câm trong hour → an."]],
+8:[["She is the tallest girl in my class.","So sánh nhất → the."],["Vietnam is in Asia, near the Pacific Ocean.","Tên nước/châu lục không the; đại dương dùng the."],["Water is essential for life.","Danh từ không đếm được nói chung → không mạo từ."]],
+9:[["He plays the violin, and she plays tennis.","Nhạc cụ: the; thể thao: không."],["The Philippines and the Netherlands are countries.","Một số tên nước số nhiều dùng the."],["Such a nice day it was!","such + a/an + adj + N."]]},
+{6:[["The ball is under the bed.","under: ở dưới."],["She goes to school on foot.","on foot: đi bộ."],["My birthday is in March.","in + tháng."]],
+7:[["We arrived at the airport at noon.","arrive at + nơi nhỏ; at noon."],["The picture is above the sofa.","above: phía trên (không chạm)."],["He lives in Ho Chi Minh City.","in + thành phố."]],
+8:[["She is married to a doctor.","be married to."],["I’m looking forward to seeing you.","look forward to + V-ing."],["He is proud of his son.","be proud of."]],
+9:[["On arriving home, she called him.","on + V-ing: ngay khi."],["In spite of being tired, he kept working.","in spite of + V-ing."],["I’m fed up with waiting.","be fed up with: chán ngấy."]]},
+{6:[["I like milk but I don’t like tea.","but: tương phản."],["Wash your hands before you eat.","before: trước khi."],["Open the door and come in.","and nối hai hành động."]],
+7:[["She was late because the bus broke down.","because chỉ lý do."],["Study hard, or you will fail.","or = nếu không thì."],["While I was cooking, he was reading.","while: trong khi."]],
+8:[["He works hard so that he can pass the exam.","so that: để mà."],["Whether you like it or not, you must go.","whether … or not: dù có … hay không."],["As soon as she saw me, she smiled.","as soon as: ngay khi."]],
+9:[["Both the teacher and the students were tired.","both…and + động từ số nhiều."],["Either you leave now or I will call the police.","either…or: hoặc … hoặc."],["Provided that you pay, you can enter.","provided that = if (với điều kiện)."]]},
+{6:[["How old are you?","Wh-question: How + adj + be + S?"],["There is a book on the desk.","There is + danh từ số ít."],["Don’t run in class!","Mệnh lệnh phủ định: Don’t + V."]],
+7:[["She is taller than her brother.","So sánh hơn: adj-er + than."],["I can swim, but I can’t dive.","Câu ghép với but."],["What a lovely garden!","Cảm thán: What + a/an + adj + N!"]],
+8:[["He asked me where I lived.","Câu hỏi tường thuật: không đảo ngữ."],["The cake was baked by my mother.","Bị động: be + V3 + by."],["I have a friend who lives in Japan.","who thay cho người."]],
+9:[["Rarely do they eat out.","Đảo ngữ với trạng từ phủ định."],["It is essential that he be on time.","Subjunctive: that + S + V nguyên mẫu."],["Having finished her homework, she went out.","Rút gọn mệnh đề (hoàn thành)."]]}
+];
+X.forEach((x,i)=>{T[i].tip=TIP[i];[6,7,8,9].forEach(g=>T[i].ex[g].push(...x[g]))});
+
+/* ===== Advanced ===== */
+const AD=[
+{n:"Conditionals & Wish",k:[["If he had saved money, he would be rich now.","Điều kiện hỗn hợp: If + had V3 (quá khứ), S + would + V (hiện tại)."],["I wish I knew the answer. / I wish I had studied harder. / I wish it would stop.","wish: hiện tại → V2/were; quá khứ → had V3; tương lai → would + V."],["You can go provided that you finish your work.","provided/as long as = if; otherwise = nếu không thì."]],
+q:[["If he had saved money, he ___ rich now.",["would be","would have been","will be"],0,"Điều kiện quá khứ, kết quả ở hiện tại (now) → would + V."],["I wish I ___ how to swim.",["know","knew","had known"],1,"Ước điều không có ở hiện tại → wish + V2."],["I wish I ___ harder last year.",["study","studied","had studied"],2,"Ước về quá khứ (last year) → wish + had V3."],["You can borrow my car ___ you drive carefully.",["unless","provided that","otherwise"],1,"provided that = với điều kiện. unless = nếu không."],["Had I known about the traffic, I ___ earlier.",["would leave","would have left","will leave"],1,"Had + S + V3 = If + S + had V3 (loại 3) → would have + V3."]]},
+{n:"Reported & Passive",k:[["“I will help you,” he said. → He said he would help me.","Tường thuật: lùi thì (will → would, can → could, now → then)."],["She asked me where I lived.","Câu hỏi tường thuật: không đảo ngữ; Yes/No dùng if/whether."],["I had my car repaired. / He is said to be rich.","Bị động nhờ vả have + O + V3; bị động với say/believe: be said to + V."]],
+q:[["“I will help you,” he said. → He said he ___ me.",["will help","would help","helps"],1,"Câu tường thuật lùi thì: will → would."],["“Where do you live?” she asked me. → She asked me where ___.",["do I live","I lived","did I live"],1,"Không đảo ngữ; lùi thì live → lived; you → I."],["I had my car ___ yesterday.",["repair","repaired","repairing"],1,"have + O + V3: nhờ ai làm gì cho mình."],["People say that he is rich. → He ___ rich.",["is said to be","says to be","is said being"],0,"S + be said + to V."],["The report ___ by Friday.",["must finish","must be finished","must have finished"],1,"Bị động với động từ khuyết thiếu: modal + be + V3."]]},
+{n:"Inversion (Đảo ngữ)",k:[["Never have I seen such a beautiful view.","Never/Rarely/Seldom/Little + trợ động từ + S + V."],["No sooner had we left than it started to rain.","No sooner … than / Hardly … when + had + S + V3."],["Not until midnight did he come home.","Not until/Only after/Only when + trợ động từ + S + V."]],
+q:[["Never ___ such a beautiful view.",["I have seen","have I seen","I saw"],1,"Never ở đầu câu → đảo trợ động từ lên trước chủ ngữ."],["No sooner had we left ___ it started to rain.",["when","than","then"],1,"No sooner … than."],["Hardly had she arrived ___ the party began.",["than","when","then"],1,"Hardly … when."],["Not until midnight ___ home.",["he came","did he come","he did come"],1,"Not until ở đầu câu → did he come."],["So tired ___ that he fell asleep at once.",["he was","was he","did he"],1,"So + adj + be + S + that …: đảo be."]]},
+{n:"Relative & Reduction",k:[["The girl standing there is my sister.","Rút gọn chủ động: V-ing."],["The book written by him is famous.","Rút gọn bị động: V3."],["He is the first person to arrive. / He passed, which surprised us.","the first/only/last + to V; which thay cho cả mệnh đề trước."]],
+q:[["The boy ___ next to me is my cousin.",["sits","sitting","sat"],1,"Rút gọn mệnh đề quan hệ chủ động: V-ing."],["The house ___ in 1990 is very old.",["built","building","to build"],0,"Rút gọn bị động: V3."],["She was the first woman ___ the prize.",["win","to win","winning"],1,"Sau the first/only/last dùng to V."],["He failed the exam, ___ upset his parents.",["that","which","what"],1,"which thay cho cả mệnh đề phía trước; that không đứng sau dấu phẩy."],["The teacher ___ I spoke is strict.",["whom","to whom","which"],1,"Giới từ đứng trước đại từ quan hệ: to whom."]]},
+{n:"Word Formation & Phrasal Verbs",k:[["honest → honesty, honestly; enthusiasm → enthusiastic → enthusiastically","Hậu tố: -tion/-ment/-ness (N), -ful/-ous/-ive (adj), -ly (adv)."],["give up, look after, put off, turn down","give up: từ bỏ · look after: chăm sóc · put off: hoãn · turn down: từ chối."],["carry out, come up with","carry out: thực hiện · come up with: nghĩ ra."]],
+q:[["She is a very ___ girl; she always tells the truth.",["honesty","honest","honestly"],1,"Sau very, trước danh từ girl → tính từ honest."],["He spoke ___ about his plans.",["enthusiasm","enthusiastic","enthusiastically"],2,"Bổ nghĩa cho động từ spoke → trạng từ."],["The match was ___ because of the rain.",["put off","put on","put up"],0,"put off = hoãn lại."],["She ___ the job offer because the salary was low.",["turned down","turned on","turned up"],0,"turn down = từ chối."],["He came ___ a brilliant idea.",["up with","up to","in for"],0,"come up with = nghĩ ra."]]},
+{n:"Modals Perfect & Subjunctive",k:[["It must have rained last night.","must have V3: chắc chắn đã · can’t have V3: chắc chắn không · might have V3: có lẽ đã."],["You should have told me.","should have V3: lẽ ra nên (nhưng đã không) · needn’t have V3: đã làm nhưng không cần."],["It’s high time we went home. / I’d rather you didn’t smoke.","It’s (high) time / would rather + S + V2. Suggest/demand that + S + V nguyên mẫu."]],
+q:[["The ground is wet. It ___ last night.",["must have rained","must rain","should rain"],0,"Suy đoán chắc chắn về quá khứ → must have V3."],["You ___ me earlier; now it is too late.",["should tell","should have told","must have told"],1,"Trách/tiếc việc đã không làm → should have V3."],["The teacher demanded that he ___ the room.",["leaves","leave","left"],1,"demand that + S + V nguyên mẫu (subjunctive)."],["It’s high time we ___ home.",["go","went","will go"],1,"It’s (high) time + S + V2."],["I’d rather you ___ in here.",["don’t smoke","didn’t smoke","won’t smoke"],1,"would rather + S + V2 (nhờ người khác không làm gì)."]]}
+];
+let ad=0,adc=false,ada={};
+function rAd(){
+  const t=AD[ad];let s=0;
+  let h='<div class="tabs">'+AD.map((x,i)=>`<button class="tab ${i==ad?"on":""}" data-i="${i}">${x.n}</button>`).join("")+"</div>";
+  h+='<h3>📚 Kiến thức mở rộng</h3><div class="gx">'+t.k.map(e=>`<p><b class="ex">${e[0]}</b><small>👉 ${e[1]}</small></p>`).join("")+"</div><h3>🧠 Bài tập</h3>";
+  t.q.forEach((q,i)=>{
+    if(i==0)h+='<div class="lv m">⭐ Nâng cao</div>';if(i==t.b)h+='<div class="lv h">🏆 Thử thách</div>';
+    const a=ada[ad+"_"+i],ok=a===q[2];if(adc&&ok)s++;
+    h+=`<div class="q ${adc?(ok?"good":"bad"):""}"><p>${i+1}. ${q[0]}</p><div class="opts">`+q[1].map((o,j)=>{let c="";if(adc){if(j===q[2])c="ok";else if(j===a)c="no"}else if(j===a)c="sel";return `<button class="${c}" data-q="${i}" data-o="${j}">${o}</button>`}).join("")+"</div>";
+    if(adc)h+=`<div class="exp">${ok?"✅ Chính xác! ":(a===undefined?"⚠️ Bạn chưa chọn. ":"❌ Chưa đúng. ")}Đáp án: <b>${q[1][q[2]]}</b>. ${q[3]}</div>`;
+    h+="</div>";
+  });
+  h+='<div class="bar"><button class="btn pri" data-act="check">✔ Kiểm tra đáp án</button><button class="btn" data-act="reset">↺ Làm lại</button></div>';
+  if(adc)h+=`<div class="res">🏅 Kết quả: ${s}/${t.q.length}<br>${s==t.q.length?"Tuyệt đối! Đúng chất học sinh giỏi 🌟":s>=t.q.length*.6?"Khá tốt! Xem lại phần giải thích các câu sai nhé 👍":"Đây là kiến thức khó, hãy đọc lại phần kiến thức mở rộng rồi thử lại 💪"}</div>`;
+  $("#adv").innerHTML=h;
+}
+$("#adv").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.i!==undefined){ad=+b.dataset.i;adc=false;sfx(ad+2);rAd()}
+  else if(b.dataset.q!==undefined){if(adc)return;ada[ad+"_"+b.dataset.q]=+b.dataset.o;sfx(6);rAd()}
+  else if(b.dataset.act==="check"){adc=true;rAd();let s=0;AD[ad].q.forEach((q,i)=>{if(ada[ad+"_"+i]===q[2])s++});pop(s>=AD[ad].q.length*.6);$("#adv .res").scrollIntoView({behavior:"smooth",block:"center"})}
+  else if(b.dataset.act==="reset"){for(const k in ada)if(k.startsWith(ad+"_"))delete ada[k];adc=false;sfx(5);rAd()}
+});
+
+/* ===== Thêm bài tập & ví dụ (đợt 3) ===== */
+const XQ=[
+{e:[["My sister ___ breakfast at 6 every day.",["has","have","is having"],0,"every day → hiện tại đơn; sister số ít → has."],["We ___ a test last week.",["have","had","will have"],1,"last week → quá khứ đơn: had."]],
+m:[["I ___ my keys. I can’t find them.",["lose","lost","have lost"],2,"Hành động xong nhưng kết quả còn ở hiện tại → hiện tại hoàn thành."],["What ___ you doing at 8 p.m. last night?",["are","were","have"],1,"Thời điểm cụ thể trong quá khứ → was/were + V-ing."]],
+h:[["I ___ to Paris three times so far.",["went","have been","was"],1,"so far → hiện tại hoàn thành: have been to."]]},
+{e:[["Can you pass me ___ salt, please?",["a","the","an"],1,"Vật cụ thể, người nghe biết → the."],["She wants to be ___ doctor.",["a","an","the"],0,"doctor bắt đầu bằng phụ âm → a."]],
+m:[["We stayed at ___ hotel near the beach.",["a","an","the"],0,"hotel đọc /h/ (phụ âm) → a."],["___ Mount Everest is the highest mountain.",["The","A","(no article)"],2,"Tên một ngọn núi đơn lẻ không dùng the."]],
+h:[["She bought ___ one-way ticket.",["a","an","the"],0,"one bắt đầu bằng âm /w/ (phụ âm) → a."]]},
+{e:[["The keys are ___ my bag.",["in","on","at"],0,"in: bên trong."],["We have lunch ___ noon.",["in","on","at"],2,"at noon."]],
+m:[["She is good ___ painting.",["at","in","on"],0,"be good at."],["I’m looking ___ my glasses.",["at","for","after"],1,"look for = tìm kiếm."]],
+h:[["He is responsible ___ the project.",["for","of","to"],0,"be responsible for."]]},
+{e:[["I was tired, ___ I kept working.",["but","so","because"],0,"Hai ý tương phản → but."],["Ann ___ Ben are friends.",["and","but","so"],0,"and nối hai danh từ."]],
+m:[["I’ll wait here ___ you come back.",["until","because","although"],0,"until = cho đến khi."],["He didn’t come ___ he was sick.",["because","so","or"],0,"because chỉ lý do."]],
+h:[["___ he is rich, he isn’t happy.",["Even though","Because","So"],0,"Even though = mặc dù (nhượng bộ)."]]},
+{e:[["Choose the correct sentence.",["I am go to school.","I go to school.","I goes to school."],1,"I + V nguyên mẫu."],["___ is your name?",["What","Where","When"],0,"Hỏi tên → What."]],
+m:[["Choose the correct order.",["He is always late.","He always is late.","Always he is late."],0,"Trạng từ tần suất đứng sau be."],["There ___ two books on the table.",["is","are","be"],1,"There are + danh từ số nhiều."]],
+h:[["Choose the correct sentence.",["The more you practise, the better you become.","More you practise, better you become.","The more you practise, more better you become."],0,"The + so sánh hơn …, the + so sánh hơn …"]]}
+];
+XQ.forEach((x,i)=>["e","m","h"].forEach(k=>T[i].q[k].push(...x[k])));
+const X2=[
+{6:[["He always brushes his teeth after meals.","always → hiện tại đơn."],["Listen! Someone is knocking at the door.","Listen! → hiện tại tiếp diễn."]],7:[["I went to bed late yesterday.","yesterday → quá khứ đơn."],["She will be 13 next month.","next month → tương lai đơn."]],8:[["How long have you studied English?","How long + hiện tại hoàn thành."],["When I got home, my mom was cooking.","Một hành động đang diễn ra khi hành động khác xảy ra."]],9:[["She said she had lost her wallet.","Tường thuật: lùi về quá khứ hoàn thành."],["The train will have left by the time we arrive.","by the time + hiện tại đơn → tương lai hoàn thành."]]},
+{6:[["I eat an egg every morning.","egg: nguyên âm → an."],["He has a cat. The cat is cute.","Nhắc lại lần hai → the."]],7:[["She is an actress.","actress đọc /æ/ → an."],["We play badminton after school.","Môn thể thao không dùng mạo từ."]],8:[["The Red River flows through Hanoi.","Tên sông dùng the."],["He is the only child in his family.","the + only."]],9:[["The poor need our help.","the + tính từ chỉ nhóm người."],["What an idea!","What + a/an + N: âm đầu quyết định a hay an."]]},
+{6:[["The cat is behind the door.","behind: phía sau."],["I go to bed at 10 p.m.","at + giờ."]],7:[["She walks to school every day.","to: hướng đến."],["There is a bridge across the river.","across: băng qua."]],8:[["He is interested in science.","be interested in."],["Thanks for helping me.","thank … for."]],9:[["She is capable of solving it.","be capable of + V-ing."],["He congratulated me on passing the exam.","congratulate sb on."]]},
+{6:[["Would you like milk or juice?","or: lựa chọn."],["I was hungry, so I ate a sandwich.","so: chỉ kết quả."]],7:[["He is rich but unhappy.","but nối hai tính từ tương phản."],["When she came, we were having dinner.","when: khi."]],8:[["Since it was late, we went home.","since = because (vì)."],["Though he is young, he is wise.","though = although."]],9:[["No sooner had he left than it rained.","no sooner … than."],["She speaks both English and French.","both … and."]]},
+{6:[["My school is big.","S + be + adj."],["Open your books, please.","Mệnh lệnh lịch sự thêm please."]],7:[["Do you like pizza?","Nghi vấn hiện tại đơn: Do + S + V?"],["She can’t swim.","can’t + V: không thể."]],8:[["The film was so boring that I fell asleep.","so + adj + that."],["It’s too hot to go out.","too + adj + to V."]],9:[["Were I you, I would accept it.","Đảo ngữ điều kiện loại 2."],["It was Tom who broke the vase.","Câu chẻ: It was … who/that …"]]}
+];
+X2.forEach((x,i)=>[6,7,8,9].forEach(g=>T[i].ex[g].push(...x[g])));
+
+/* ===== Advanced: thêm câu hỏi ===== */
+const NQ=[
+{s:[["If it ___ tomorrow, we will cancel the picnic.",["rains","will rain","rained"],0,"Loại 1: If + hiện tại đơn, will + V."],["If I ___ you, I would apologise.",["am","were","will be"],1,"Loại 2: dùng were cho mọi ngôi."],["If you had left earlier, you ___ the train.",["would catch","would have caught","caught"],1,"Loại 3: If + had V3, would have + V3."],["___ you study, you will fail.",["If","Unless","Although"],1,"Unless = if … not."],["I wish it ___ raining.",["stops","would stop","had stopped"],1,"wish + would: mong điều gì thay đổi / phàn nàn."]],
+c:[["If it ___ for his help, I would have failed.",["weren’t","hadn’t been","wasn’t"],1,"If it hadn’t been for = nếu không nhờ (loại 3)."],["Should you need help, ___ me.",["call","calling","you call"],0,"Should + S + V = If you should …; mệnh đề chính thường là mệnh lệnh."],["He talks as if he ___ everything, but he knows nothing.",["knows","knew","will know"],1,"as if giả định không có thật ở hiện tại → V2."]]},
+{s:[["“I am tired,” she said. → She said that she ___ tired.",["is","was","were"],1,"Lùi thì: am → was."],["“Do you like tea?” he asked. → He asked me ___ I liked tea.",["that","if","what"],1,"Yes/No question → if/whether."],["The window ___ by someone last night.",["broke","was broken","is broken"],1,"Bị động quá khứ đơn: was + V3."],["English ___ all over the world.",["speaks","is spoken","spoke"],1,"Bị động hiện tại đơn: is/are + V3."],["“Don’t be late,” she told me. → She told me ___ late.",["not to be","don’t be","to not be"],0,"Mệnh lệnh phủ định tường thuật: told + O + not to V."]],
+c:[["He said, “I will come tomorrow.” → He said he would come ___.",["tomorrow","the next day","yesterday"],1,"Tường thuật: tomorrow → the next day / the following day."],["The thief is believed ___ the town last night.",["to leave","to have left","leaving"],1,"Hành động xảy ra trước hiện tại → to have + V3."],["I must get my watch ___.",["fix","fixed","fixing"],1,"get + O + V3: nhờ ai làm gì."]]},
+{s:[["Rarely ___ he eat meat.",["does","do","is"],0,"Rarely ở đầu câu → đảo: does he eat."],["Seldom ___ they travel abroad.",["do","are","did"],0,"Seldom + do + S + V."],["Little ___ he know that she was watching him.",["did","does","do"],0,"Little + did + S + V (câu ở quá khứ)."],["Only when the bell rang ___ the room.",["they left","did they leave","they did leave"],1,"Only when + mệnh đề, trợ động từ + S + V."],["Not only ___ the exam, but he also got a scholarship.",["he passed","did he pass","he did pass"],1,"Not only ở đầu câu → đảo ngữ."]],
+c:[["Under no circumstances ___ open this door.",["you should","should you","you must"],1,"Under no circumstances + should + S + V."],["Such ___ his anger that he broke the table.",["was","did","is"],0,"Such + be + N + that …: đảo be."],["Were he to ask me, I ___ him the truth.",["will tell","would tell","told"],1,"Were S to V = If S were to V (loại 2) → would + V."]]},
+{s:[["The man ___ car was stolen called the police.",["who","whose","whom"],1,"whose + N chỉ sở hữu."],["This is the place ___ I was born.",["which","where","who"],1,"where thay cho nơi chốn."],["The girl ___ by the teacher is my friend.",["praising","praised","to praise"],1,"Rút gọn bị động: V3."],["Anyone ___ wants to join must register.",["who","whom","whose"],0,"who làm chủ ngữ, thay cho người."],["The reason ___ he left is unknown.",["why","which","who"],0,"the reason + why."]],
+c:[["The book, ___ I bought yesterday, is great.",["that","which","what"],1,"Mệnh đề không xác định (có dấu phẩy) không dùng that."],["He has two sons, both of ___ are doctors.",["who","whom","them"],1,"both of whom: giới từ + whom."],["The first student ___ the room was Anna.",["leave","to leave","leaving"],1,"the first/only/last + to V."]]},
+{s:[["Her ___ was clear: she wanted to win.",["determine","determination","determined"],1,"Sau her cần danh từ: determination."],["It was an ___ answer. Nobody understood it.",["clearly","unclear","unclearly"],1,"Sau an, trước danh từ → tính từ phủ định: unclear."],["Please ___ your shoes before entering.",["take off","take out","take up"],0,"take off = cởi ra."],["We ran ___ of milk, so I bought some.",["out","off","away"],0,"run out of = hết."],["He ___ his sister’s children while she worked.",["looked after","looked for","looked into"],0,"look after = chăm sóc."]],
+c:[["The company decided to ___ the old system.",["put up with","do away with","get away with"],1,"do away with = loại bỏ."],["The ___ of the new road reduced traffic.",["construct","construction","constructive"],1,"The + N + of …: construction."],["She is very ___; she can’t make decisions.",["decisive","indecisive","decision"],1,"indecisive = thiếu quyết đoán."]]},
+{s:[["He ___ the test; he got 100%.",["must have passed","can’t have passed","should have passed"],0,"Suy đoán chắc chắn về quá khứ → must have V3."],["She ___ at home; I saw her at the mall then.",["can’t have been","must have been","should have been"],0,"Chắc chắn KHÔNG → can’t have V3."],["You ___ a gift; it was not necessary.",["needn’t have brought","mustn’t bring","can’t have brought"],0,"needn’t have V3: đã làm nhưng không cần thiết."],["I suggest that she ___ a doctor.",["sees","see","saw"],1,"suggest that + S + V nguyên mẫu."],["She’d rather ___ at home than go out.",["stay","to stay","stayed"],0,"would rather + V nguyên mẫu."]],
+c:[["Where is Tom? He ___ the bus.",["might have missed","can’t have missed","needn’t have missed"],0,"Có lẽ đã lỡ (không chắc chắn) → might have V3."],["It is vital that the report ___ on time.",["is submitted","be submitted","was submitted"],1,"Subjunctive: that + S + (should) be + V3."],["If only I ___ more careful last time!",["am","were","had been"],2,"If only + had V3: tiếc nuối về quá khứ."]]}
+];
+NQ.forEach((x,i)=>{const t=AD[i];t.b=3+x.s.length;t.q=[...t.q.slice(0,3),...x.s,...t.q.slice(3),...x.c]});
+AD.push(
+{n:"Gerund & Infinitive",b:5,k:[["She enjoys reading. / He avoided answering.","enjoy, avoid, finish, mind, suggest + V-ing."],["I decided to study abroad. / They hope to see you.","decide, want, hope, promise, plan + to V."],["Stop doing (ngừng) ≠ stop to do (dừng lại để) · remember to lock (nhớ để làm) ≠ remember meeting (nhớ đã làm).","Nghĩa thay đổi theo V-ing / to V."]],
+q:[["She enjoys ___ novels.",["read","reading","to read"],1,"enjoy + V-ing."],["I decided ___ abroad.",["study","studying","to study"],2,"decide + to V."],["He avoided ___ the question.",["answer","answering","to answer"],1,"avoid + V-ing."],["They hope ___ you soon.",["see","seeing","to see"],2,"hope + to V."],["It’s no use ___ over spilt milk.",["cry","crying","to cry"],1,"It’s no use + V-ing."],["I stopped ___ a drink because I was thirsty.",["to buy","buying","buy"],0,"stop + to V: dừng lại để làm gì."],["Don’t forget ___ the door when you leave.",["locking","to lock","lock"],1,"forget + to V: quên (chưa) làm."],["I remember ___ him at the party last year.",["meeting","to meet","meet"],0,"remember + V-ing: nhớ đã làm."]]},
+{n:"Comparisons & Quantifiers",b:5,k:[["The more you practise, the better you become.","So sánh kép: The + so sánh hơn …, the + so sánh hơn …"],["She is twice as old as her brother. / This is by far the best.","as … as; twice/three times as … as; by far + so sánh nhất."],["few/a few + N đếm được · little/a little + N không đếm được · a number of + N số nhiều","few/little mang nghĩa phủ định (rất ít, hầu như không)."]],
+q:[["He has ___ friends, so he feels lonely.",["few","little","a little"],0,"friends đếm được; few = rất ít (phủ định)."],["I have ___ time; let’s hurry.",["few","little","a few"],1,"time không đếm được; little = rất ít."],["She is ___ than her sister.",["more intelligent","intelligenter","most intelligent"],0,"Tính từ dài → more + adj + than."],["This is the ___ book I have ever read.",["good","better","best"],2,"the + so sánh nhất."],["He drives as ___ as his father.",["careful","carefully","more carefully"],1,"as + adv + as (bổ nghĩa cho động từ drives)."],["The harder you work, ___ you will be.",["the more successful","more successful","the most successful"],0,"The + so sánh hơn …, the + so sánh hơn …"],["A number of students ___ absent today.",["is","are","was"],1,"a number of + N số nhiều → động từ số nhiều."],["She is not as ___ as she looks.",["old","older","oldest"],0,"as + adj gốc + as."]]}
+);
+render();rAd();
+</script>
+</body>
+</html>
